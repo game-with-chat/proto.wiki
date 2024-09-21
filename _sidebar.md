@@ -1,2 +1,2 @@
 # API
-* [Socket.IO][socket.io]
+* [Socket.IO](socket.io)
